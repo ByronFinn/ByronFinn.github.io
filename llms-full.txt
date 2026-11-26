@@ -159,6 +159,12 @@ Tags: 大模型, Token, 向量, Transformer
 AI大模型完全指南：从零基础到Token与向量的深度解析。系统学习AI核心技术原理，包括Token机制、向量表示、Transformer架构等关键概念。深入理解LLM工作机制，掌握人工智能基础理论，通过实例和图表详细阐述AI应用开发的核心要点，为深度学习和AI实践奠定扎实基础。
 ## 技术实践
 
+### [一次 k3s 跨节点连接被拒的三层排查：netfilter 内核态、Scan 静默失败与内存里的驱动](https://blog.baifan.site/k3s-cross-node-tcp-reject-postmortem/)
+Date: 2026-11-26
+Tags: k3s, kube-router, NetworkPolicy, netfilter, ipset, pgx, NVIDIA驱动
+
+三节点 k3s 集群里，被 netpol 管控的 Pod 拒绝一切跨节点新建 TCP，从规则、内核版本一路查到整机 reboot 才收敛。随后又挖出长任务 Job 因 pgx Scan 吞掉 NULL 被误判中断，以及 runfile 驱动模块只活在内存里的 reboot 炸弹。
+
 ### [一次「无法登录」事故复盘：df -h 看不出的磁盘满 —— 571 万无用文件击穿 Linux inode](https://blog.baifan.site/inode-exhaustion-docker-login-failure/)
 Date: 2026-10-26
 Tags: Linux, Docker, 故障复盘, 运维, PHP, 系统底层
