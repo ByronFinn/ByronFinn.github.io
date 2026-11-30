@@ -355,6 +355,12 @@ Tags: Agent-Native SDLC, AI Code Generation, Code Review, Engineering Bottleneck
 Faster coding hasn't led to faster delivery. Industry data shows delivery stability remains under pressure, shifting the bottleneck from typing code to review queues and automated testing. The next phase focuses on pipeline overhaul: test-first criteria, tiered review automation, guardrails for non-engineers, and engineers owning architectural decisions.
 ## Engineering Practice
 
+### [Reducing Architectural Entropy: A Governance Prompt You Can Hand to an Agent](https://blog.baifan.site/en/codebase-entropy-governance-prompt/)
+Date: 2026-11-30
+Tags: Architecture Governance, AI Agent, Refactoring, Prompt Engineering, Technical Debt
+
+A long-horizon prompt for coding agents: one authoritative source per concept, one canonical implementation per responsibility, deep modules, and a deletion test — migrating callers, deleting replaced code, and converting conventions into machine-enforced regression guards.
+
 ### [OpenAI Gave Me Six Months of ChatGPT Pro for Maintaining Open Source](https://blog.baifan.site/en/codex-for-open-source/)
 Date: 2026-09-19
 Tags: Open Source, OpenAI, Codex, ChatGPT Pro, Open Source Maintenance

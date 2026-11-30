@@ -159,6 +159,12 @@ Tags: 大模型, Token, 向量, Transformer
 AI大模型完全指南：从零基础到Token与向量的深度解析。系统学习AI核心技术原理，包括Token机制、向量表示、Transformer架构等关键概念。深入理解LLM工作机制，掌握人工智能基础理论，通过实例和图表详细阐述AI应用开发的核心要点，为深度学习和AI实践奠定扎实基础。
 ## 技术实践
 
+### [代码库架构降熵：一份交给 Agent 长期执行的治理提示词](https://blog.baifan.site/codebase-entropy-governance-prompt/)
+Date: 2026-11-30
+Tags: 架构治理, AI Agent, 重构, 提示词工程, 技术债
+
+一份可直接投喂给 Coding Agent 的架构治理提示词：以单一权威来源、规范实现、深模块和删除测试为约束，在独立 worktree 中按轮次迁移调用方、删除旧实现，并把已确立的规范转成机器可执行的防回归检查。
+
 ### [一次 k3s 跨节点连接被拒的三层排查：netfilter 内核态、Scan 静默失败与内存里的驱动](https://blog.baifan.site/k3s-cross-node-tcp-reject-postmortem/)
 Date: 2026-11-26
 Tags: k3s, kube-router, NetworkPolicy, netfilter, ipset, pgx, NVIDIA驱动
