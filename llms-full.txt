@@ -50,6 +50,12 @@
 - [时间线记录器：架构分层与数据流设计](https://blog.baifan.site/time-line-editor-architecture-design/) (2025-07-14)
 ## AI技术
 
+### [代码不值钱之后：SaaS 过路费生意的退潮与边界](https://blog.baifan.site/saas-moats-after-code-commoditization/)
+Date: 2026-12-01
+Tags: SaaS, 软件工程, 商业模式, AI Agent, 深度思考
+
+过去二十年 SaaS 赚的是界面封装和迁移麻烦的过路费。大模型把写代码的成本压向零之后，套壳功能、按人头收费和垂直专注的壁垒正在同时松动；软件正在变成用完即扔的一次性工具，可生产环境里的数据一致性与责任兜底依然不会免费。
+
 ### [AI 编码的下一阶段，是重造研发系统](https://blog.baifan.site/agent-native-sdlc/)
 Date: 2026-10-11
 Tags: Agent 原生, SDLC, AI 编程, 代码评审, 软件工程, 人机协同, 技术展望
@@ -446,6 +452,12 @@ Tags: 经济学人, 地缘政治, 经济分析, 国际关系
 
 深度解读《经济学人》2025年11月刊核心观点，分析中美科技博弈、全球经济走势、地缘政治变化等关键议题。涵盖政治外交、经济金融、科技产业、社会民生等多个维度，为读者提供专业的国际关系洞察和经济学分析。
 ## 深度思考
+
+### [代码不值钱之后：SaaS 过路费生意的退潮与边界](https://blog.baifan.site/saas-moats-after-code-commoditization/)
+Date: 2026-12-01
+Tags: SaaS, 软件工程, 商业模式, AI Agent, 深度思考
+
+过去二十年 SaaS 赚的是界面封装和迁移麻烦的过路费。大模型把写代码的成本压向零之后，套壳功能、按人头收费和垂直专注的壁垒正在同时松动；软件正在变成用完即扔的一次性工具，可生产环境里的数据一致性与责任兜底依然不会免费。
 
 ### [团队分工的思考](https://blog.baifan.site/team-roles-evolution-ai-era/)
 Date: 2026-08-03

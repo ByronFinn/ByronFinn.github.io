@@ -50,6 +50,12 @@ Built with Hugo and the Blowfish theme, hosted on Cloudflare Pages. Author home:
 - [Global Trends and Geopolitics: Reading The Economist, November 2025](https://blog.baifan.site/en/economist-202511-global-analysis/) (2025-09-09)
 ## AI Technology
 
+### [SaaS After Code Commoditization: Moats, Margins, and Limits](https://blog.baifan.site/en/saas-moats-after-code-commoditization/)
+Date: 2026-12-01
+Tags: SaaS, Software Engineering, Business Models, AI Agents, Deep Thoughts
+
+Code is turning into disposable output, eroding SaaS wrappers, per-seat billing, and vertical focus—while production integrity still costs real engineering.
+
 ### [The Next Phase of AI Coding: Rebuilding the SDLC](https://blog.baifan.site/en/agent-native-sdlc/)
 Date: 2026-10-11
 Tags: Agent-Native SDLC, AI Code Generation, Code Review, Engineering Bottleneck, Human-Agent Collaboration, Software Engineering, Tech Outlook
@@ -238,6 +244,12 @@ Tags: About, Profile
 
 ByF (BaiFan / 白帆) — backend engineer and long-cycle thinker, author of the byf terminal AI coding agent and dev-skills. Applies a geologist's timescale to AI-era tech and business.
 ## Deep Thoughts
+
+### [SaaS After Code Commoditization: Moats, Margins, and Limits](https://blog.baifan.site/en/saas-moats-after-code-commoditization/)
+Date: 2026-12-01
+Tags: SaaS, Software Engineering, Business Models, AI Agents, Deep Thoughts
+
+Code is turning into disposable output, eroding SaaS wrappers, per-seat billing, and vertical focus—while production integrity still costs real engineering.
 
 ### [Rethinking Team Division of Labor](https://blog.baifan.site/en/team-roles-evolution-ai-era/)
 Date: 2026-08-03
